@@ -187,6 +187,7 @@ def draw():
 
 def main():
     img = draw()
+    assert img.size == (1024, 1024), img.size
     out_dir = os.path.dirname(OUT)
     if out_dir:
         os.makedirs(out_dir, exist_ok=True)
